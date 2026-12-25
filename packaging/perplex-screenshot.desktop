@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Perplex Screenshot
+GenericName=Screenshot Tool
+Comment=Capture the full screen or a selected area with an optional delay
+Exec=perplex-screenshot
+Icon=perplex-screenshot
+Terminal=false
+StartupNotify=true
+Categories=Graphics;
+Keywords=screenshot;capture;snip;area;screen;timer;
