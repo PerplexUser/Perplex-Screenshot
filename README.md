@@ -3,6 +3,7 @@
 # Perplex Screenshot 1.0.0
 
 A small English-language screenshot tool for Linux Mint, Ubuntu and Debian.
+I will also add a Windows Version and the Windows source in a zip file.
 
 **Developer** Michael Lappenbusch  
 [**© by www.perplex.click**](https://www.perplex.click/)
@@ -45,8 +46,6 @@ until you close it.
 | Ctrl+S | Save as PNG |
 | F1 | Show Info |
 | Esc or right-click | Cancel an area selection |
-
-![Info window with developer and copyright link](docs/info.png)
 
 ## Desktop integration and privacy
 
