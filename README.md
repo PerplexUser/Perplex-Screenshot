@@ -1,5 +1,5 @@
 # Perplex-Screenshot
-# Since Windows 11 no longer includes the classic Snipping Tool—and because most Linux distributions also lack such a feature—I created this screenshot tool.
+Since Windows 11 no longer includes the classic Snipping Tool—and because most Linux distributions also lack such a feature—I created this screenshot tool.
 # Perplex Screenshot 1.0.0
 
 A small English-language screenshot tool for Linux Mint, Ubuntu and Debian.
