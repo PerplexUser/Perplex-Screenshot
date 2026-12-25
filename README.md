@@ -9,8 +9,6 @@ A small English-language screenshot tool for Linux Mint, Ubuntu and Debian.
 
 [Installationsanleitung auf Deutsch](INSTALL-DE.md)
 
-![Perplex Screenshot main window](docs/overview.png)
-
 ## Install the Debian package
 
 Open a terminal in the folder containing the downloaded package and run
